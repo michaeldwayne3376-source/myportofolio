@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michael Dwayne | IT & Systems Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">&lt;MichaelDwayne /&gt;</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="menu-toggle" aria-label="Toggle Menu">☰</button>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <p class="terminal-prompt">$ whoami</p>
+        <h1>Hi, I'm <span class="highlight">Michael Dwayne</span></h1>
+        <h2>I build &amp; secure <span id="typed-role"></span><span class="cursor">|</span></h2>
+        <p class="hero-sub">
+          IT Specialist focused on infrastructure automation, cloud architecture, and resilient web systems.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2 class="section-title">01. About Me</h2>
+      <div class="about-grid">
+        <p>
+          I am an IT professional passionate about bridging the gap between reliable infrastructure and modern software engineering. Whether configuring automated CI/CD pipelines, hardening network security, or deploying scalable web applications, I focus on clean, maintainable solutions.
+        </p>
+        <div class="status-card">
+          <div class="status-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span>system_status.sh</span>
+          </div>
+          <pre><code>Location: United States
+Status:   Open to Opportunities
+Focus:    Cloud, DevOps &amp; Full-Stack IT
+Uptime:   99.98%</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2 class="section-title">02. Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Infrastructure &amp; Cloud</h3>
+          <ul>
+            <li>Linux Administration (Ubuntu/RHEL)</li>
+            <li>AWS / Azure Fundamentals</li>
+            <li>Docker &amp; Containerization</li>
+            <li>Active Directory &amp; IAM</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Networking &amp; Security</h3>
+          <ul>
+            <li>TCP/IP, DNS, DHCP, VPN</li>
+            <li>Firewall &amp; Endpoint Hardening</li>
+            <li>Vulnerability Scanning</li>
+            <li>Incident Response</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Development &amp; Scripting</h3>
+          <ul>
+            <li>HTML5, CSS3, JavaScript (ES6+)</li>
+            <li>Python &amp; Bash Scripting</li>
+            <li>Git &amp; GitHub Actions</li>
+            <li>REST APIs &amp; SQL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2 class="section-title">03. Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Automated Server Health Monitor</h3>
+          <p>A lightweight Bash and Python daemon that tracks CPU, memory, and disk thresholds and sends real-time webhook alerts.</p>
+          <div class="tags">
+            <span>Python</span><span>Bash</span><span>Linux</span>
+          </div>
+          <a href="https://github.com/michaeldwayne3376-source" target="_blank" rel="noopener">Source Code &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <h3>HomeLab Virtualized Network</h3>
+          <p>Segmented VLAN architecture running Proxmox, pfSense firewall rules, and containerized self-hosted services.</p>
+          <div class="tags">
+            <span>Proxmox</span><span>Networking</span><span>Docker</span>
+          </div>
+          <a href="https://github.com/michaeldwayne3376-source" target="_blank" rel="noopener">Documentation &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <h3>IT Ticketing &amp; Asset Dashboard</h3>
+          <p>Responsive web interface for tracking hardware inventory, software licenses, and internal support requests.</p>
+          <div class="tags">
+            <span>HTML/CSS</span><span>JavaScript</span><span>REST API</span>
+          </div>
+          <a href="https://github.com/michaeldwayne3376-source" target="_blank" rel="noopener">View Repo &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <h2 class="section-title">04. Contact</h2>
+      <p>Have a question, project idea, or role in mind? Send a message directly below.</p>
+      <form id="contact-form" class="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="form-feedback" class="feedback"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Michael Dwayne. Hosted on GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
